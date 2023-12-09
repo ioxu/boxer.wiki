@@ -2,9 +2,10 @@ Welcome to the boxer wiki!
 
 test diagram:
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+classDiagram
+    note "Containers"
+    class Container
+    Container: +string name
+    Container: +pyglet.window.Window window
+    Container: +get_available_size_from_parent()
 ```
