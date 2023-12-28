@@ -1,5 +1,8 @@
 Welcome to the boxer wiki!
 
+[[Containers]]
+
+
 test diagram:
 ```mermaid
 classDiagram
